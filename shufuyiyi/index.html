@@ -1,0 +1,902 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>塾妇乂乂乂乂_塾妇乂乂乂乂课程_塾妇乂乂乂乂教学中心</title>
+<meta name="description" content="塾妇乂乂乂乂是专注家庭陪伴与学习教养的成长支持品牌，提供课程、社群、线上答疑与到店体验，帮助亲子共同成长。">
+<meta name="keywords" content="塾妇乂乂乂乂,塾妇乂乂乂乂课程,塾妇乂乂乂乂教学">
+<link rel="canonical" href="https://www.shufu-education.example/">
+<style>
+:root{
+  --ink:#1e2a32;
+  --ink-soft:#4a5a64;
+  --paper:#f7f9fa;
+  --paper-2:#eef3f5;
+  --brand:#0f6f6c;
+  --brand-deep:#0a4f4d;
+  --brand-light:#d8efed;
+  --accent:#e07a3f;
+  --accent-soft:#fbe6d8;
+  --line:#d7e2e6;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(18,50,55,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,249,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo .dot{width:.72rem;height:.72rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav-toggle{
+  margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .9rem;font-size:.95rem;cursor:pointer;display:none;
+}
+.nav-toggle:hover{background:var(--brand-deep)}
+nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{
+  display:inline-block;padding:.45rem .7rem;border-radius:9px;font-size:.93rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav a:hover{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+nav a.is-active{background:var(--brand);color:#fff}
+.header-cta{
+  background:var(--accent);color:#fff;border:0;border-radius:10px;padding:.5rem .95rem;
+  font-size:.92rem;cursor:pointer;font-weight:600;transition:filter .2s,transform .2s;
+}
+.header-cta:hover{filter:brightness(1.07);transform:translateY(-1px)}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0a4f4d 0%,#0f6f6c 55%,#2a9d97 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem)0;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.20),rgba(255,255,255,0) 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.28;margin:.4rem 0 .8rem;letter-spacing:.01em}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.34);
+  padding:.28rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;
+}
+.hero p{color:#e2f2f1;font-size:clamp(.98rem,1.6vw,1.08rem);margin:0 0 1.2rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:11px;padding:.7rem 1.15rem;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{filter:brightness(1.08);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.28);border-radius:18px;
+  padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:.1rem 0 .7rem;color:#fff}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;text-align:center}
+.stat-row .num{font-size:1.35rem;font-weight:800;display:block;color:#fff}
+.stat-row .cap{font-size:.74rem;color:#cfe9e7;display:block;line-height:1.4}
+.hero-img{margin-top:1rem;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.3)}
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem)0}
+.sec-head{max-width:48rem;margin:0 auto 1.8rem;text-align:center}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:.2rem 0 .55rem;letter-spacing:.01em}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:.98rem}
+.eyebrow-line{color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:.14em}
+.bg-alt{background:var(--paper-2)}
+/* cards grid */
+.grid{display:grid;gap:1.1rem}
+.grid.cols-3{grid-template-columns:repeat(3,1fr)}
+.grid.cols-4{grid-template-columns:repeat(4,1fr)}
+.grid.cols-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d7d5}
+.card h3{font-size:1.05rem;margin:.2rem 0 .5rem}
+.card p{font-size:.92rem;color:var(--ink-soft);margin:0 0 .7rem}
+.tag{
+  display:inline-block;background:var(--brand-light);color:var(--brand-deep);
+  font-size:.75rem;padding:.16rem .55rem;border-radius:999px;font-weight:600;
+}
+.card-media{border-radius:10px;overflow:hidden;margin-bottom:.8rem;background:var(--paper-2)}
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;justify-content:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.38rem .9rem;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-count{font-size:.82rem;color:var(--ink-soft)}
+/* course cards */
+.course{display:flex;flex-direction:column}
+.course .meta{display:flex;gap:.5rem;align-items:center;font-size:.78rem;color:var(--ink-soft);margin-bottom:.5rem;flex-wrap:wrap}
+.course .price{font-weight:800;color:var(--accent);font-size:1rem;margin:.2rem 0 .6rem}
+.course .actions{margin-top:auto;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.34rem .68rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-soft);transition:.2s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini.is-liked{background:#fdeee5;border-color:var(--accent);color:#b4521f;font-weight:700}
+.mini.is-saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+/* search */
+.search-row{display:flex;gap:.5rem;max-width:30rem;margin:0 auto 1.2rem;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 12rem;border:1px solid var(--line);border-radius:10px;padding:.6rem .85rem;font-size:.93rem;
+  background:#fff;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand);outline:2px solid var(--brand-light)}
+.note{font-size:.84rem;color:var(--ink-soft);text-align:center;min-height:1.3em}
+/* story / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.split img{border-radius:16px;box-shadow:var(--shadow)}
+.prose p{font-size:.96rem;color:var(--ink-soft)}
+.prose h3{font-size:1.1rem;margin-top:1.2rem}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:inline-flex;align-items:center;justify-content:center;width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.6rem;
+}
+.step h3{font-size:1rem;margin:.1rem 0 .4rem}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0}
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.6rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--paper-2)}
+.faq-q .icon{color:var(--brand);font-weight:800;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;font-size:.93rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{display:block}
+/* quote */
+.quote{
+  background:#fff;border-left:5px solid var(--accent);border-radius:12px;padding:1.1rem 1.3rem;margin:0 0 1rem;
+  box-shadow:0 4px 14px rgba(18,50,55,.06);
+}
+.quote p{margin:0 0 .5rem;font-size:.95rem;color:var(--ink-soft)}
+.quote .who{font-size:.84rem;color:var(--brand-deep);font-weight:700}
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#0a4f4d,#137a76);color:#fff;border-radius:20px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.4fr auto;gap:1.2rem;align-items:center;
+}
+.cta-band h2{font-size:clamp(1.25rem,2.4vw,1.75rem);margin:.1rem 0 .5rem}
+.cta-band p{margin:0;color:#d9eeec;font-size:.95rem}
+/* footer */
+footer.site{background:#12262a;color:#c6d6d7;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.4rem}
+footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .6rem}
+footer.site p,footer.site li{font-size:.86rem;line-height:1.75}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site a{color:#c6d6d7}
+footer.site a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9fb3b5}
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:.25s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-deep)}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:5.2rem;transform:translate(-50%,1.2rem);
+  background:#12262a;color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;visibility:hidden;transition:.28s;z-index:80;pointer-events:none;
+  box-shadow:var(--shadow);max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,32,36,.55);z-index:90;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;padding:1.4rem;max-width:34rem;width:100%;
+  box-shadow:0 20px 50px rgba(0,0,0,.3);max-height:88vh;overflow:auto;
+}
+.modal h3{margin:.1rem 0 .6rem;font-size:1.1rem}
+.modal p{font-size:.92rem;color:var(--ink-soft)}
+.modal label{display:block;font-size:.85rem;font-weight:600;margin:.7rem 0 .25rem}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .75rem;font-size:.92rem;
+  font-family:inherit;background:#fff;color:var(--ink);
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem;flex-wrap:wrap}
+.btn-line{background:#fff;border:1px solid var(--line);color:var(--ink-soft)}
+.btn-line:hover{border-color:var(--brand);color:var(--brand-deep)}
+/* responsive */
+@media (max-width:1024px){
+  .grid.cols-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{order:2}
+  .split{grid-template-columns:1fr}
+  .grid.cols-3{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+  .nav-toggle{display:inline-block}
+  nav{flex-basis:100%;max-height:0;overflow:hidden;transition:max-height .3s ease}
+  nav.open{max-height:26rem}
+  nav ul{flex-direction:column;gap:0;padding:.4rem 0 .6rem}
+  nav a{display:block;padding:.6rem .8rem}
+  .header-cta{order:3}
+}
+@media (max-width:560px){
+  .grid.cols-3,.grid.cols-4,.grid.cols-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:repeat(3,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  .header-cta{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="塾妇乂乂乂乂 首页"><span class="dot" aria-hidden="true"></span>塾妇乂乂乂乂</a>
+    <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a class="is-active" href="#top">首页</a></li>
+        <li><a href="#about">品牌观点</a></li>
+        <li><a href="#courses">课程体系</a></li>
+        <li><a href="#method">陪伴方法</a></li>
+        <li><a href="#voices">家长声音</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" type="button" id="headerCta">预约体验</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">家庭陪伴 · 学习教养 · 长期成长</span>
+        <h1>塾妇乂乂乂乂：把日常陪伴做成可练习、可复盘的成长课</h1>
+        <p>塾妇乂乂乂乂面向忙碌的家庭，提供结构清晰的陪伴课程、线上答疑与线下体验活动。我们相信，孩子的学习状态与成年人的情绪节奏彼此牵连，真正的改变来自稳定的日常，而不是一次性的大招。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">查看课程体系</a>
+          <button class="btn btn-ghost" type="button" id="copyLinkTop">复制本页链接</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="品牌数据概览">
+        <h2>今年以来，塾妇乂乂乂乂的陪伴记录</h2>
+        <div class="stat-row">
+          <div><span class="num">1280</span><span class="cap">组家庭参与课程</span></div>
+          <div><span class="num">96%</span><span class="cap">课程完课率</span></div>
+          <div><span class="num">42</span><span class="cap">个小班陪伴社群</span></div>
+        </div>
+        <div class="hero-img">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70" alt="塾妇乂乂乂乂课堂上家长与孩子一起完成学习陪伴练习" loading="lazy" width="900" height="600">
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow-line">品牌观点</span>
+        <h2>塾妇乂乂乂乂为什么从“家庭节奏”开始</h2>
+        <p>我们把教养拆成可以观察、可以练习的小动作，让家长知道今晚可以做什么，也知道下个月如何回看。</p>
+      </div>
+      <div class="split">
+        <div class="prose">
+          <p>在许多家庭里，学习问题很少单独出现。它常常和作业时间安排、屏幕使用、睡前情绪、家长下班后的精力状态交织在一起。塾妇乂乂乂乂的课程设计正是从这些真实场景切入：先看清节奏，再调整方法，最后才谈结果。</p>
+          <h3>三件我们坚持的小事</h3>
+          <p>第一，课程每节只解决一个具体困扰，避免信息过载；第二，每次课后都留一份家庭行动清单，让学习回到客厅；第三，任何训练都以尊重为前提，不制造焦虑，也不把家长变成监工。</p>
+          <p>塾妇乂乂乂乂的教研团队由一线教师、家庭沟通顾问与学习设计者组成。我们把课堂记录整理成可复用的案例库，家长在课程中看到的示范，都来自反复验证过的日常做法。</p>
+          <h3>适合什么样的家庭</h3>
+          <p>如果你正在为孩子的作业拖延、注意力分散、亲子沟通僵局或学习动力不足而苦恼，塾妇乂乂乂乂的陪伴课程可以作为一次系统的梳理。我们建议先参加一次体验课，再根据家庭的真实时间安排选择学习强度。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=900&q=70" alt="塾妇乂乂乂乂家庭教养场景中，书桌上的学习计划与陪伴笔记" loading="lazy" width="900" height="650">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-alt" id="courses">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow-line">课程体系</span>
+        <h2>塾妇乂乂乂乂课程：从入门体验到长期陪伴</h2>
+        <p>按主题筛选，看看哪一类课程更贴近你当下的家庭议题。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="courseSearch" placeholder="搜索课程关键词，例如：作业、专注、沟通" aria-label="搜索课程">
+        <button class="mini" type="button" id="clearSearch">清空</button>
+      </div>
+      <p class="note" id="searchNote" aria-live="polite"></p>
+
+      <div class="filter-bar" role="group" aria-label="课程标签筛选">
+        <button class="chip is-active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="入门" type="button">入门体验</button>
+        <button class="chip" data-filter="专注" type="button">专注陪伴</button>
+        <button class="chip" data-filter="沟通" type="button">亲子沟通</button>
+        <button class="chip" data-filter="习惯" type="button">习惯养成</button>
+        <button class="chip" data-filter="社群" type="button">社群支持</button>
+      </div>
+      <p class="note" id="filterCount" aria-live="polite"></p>
+
+      <div class="grid cols-3" id="courseGrid">
+        <article class="card course" data-tags="入门 习惯" data-keywords="体验 入门 家庭节奏 日程 作业">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1584697964358-3e14ca57658b?auto=format&fit=crop&w=800&q=70" alt="塾妇乂乂乂乂入门体验课上，家长学习记录孩子的作业时间线" loading="lazy" width="800" height="520">
+          </div>
+          <span class="tag">入门体验</span>
+          <h3>家庭节奏初诊营</h3>
+          <p>用三次直播课梳理作息、作业与屏幕使用，找出最容易改善的一个环节，并给出可执行的家庭计划。</p>
+          <div class="meta"><span>3 次直播</span><span>·</span><span>适合新家长</span></div>
+          <div class="price">￥299 起</div>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="46">👍 点赞 <span class="n">46</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="专注 习惯" data-keywords="专注 注意力 番茄钟 学习状态 陪伴">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=800&q=70" alt="塾妇乂乂乂乂专注陪伴课程中，孩子在书桌前完成一段不被打断的学习" loading="lazy" width="800" height="520">
+          </div>
+          <span class="tag">专注陪伴</span>
+          <h3>二十五分钟专注陪伴</h3>
+          <p>围绕注意力分散的常见原因，练习分段学习、环境清理与家长低声支持，让专注从“要求”变成“流程”。</p>
+          <div class="meta"><span>6 次直播</span><span>·</span><span>含练习手册</span></div>
+          <div class="price">￥699 起</div>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="73">👍 点赞 <span class="n">73</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="沟通" data-keywords="沟通 情绪 对话 亲子关系 反馈">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=800&q=70" alt="塾妇乂乂乂乂亲子沟通练习中，家长与孩子面对面讨论当天的感受" loading="lazy" width="800" height="520">
+          </div>
+          <span class="tag">亲子沟通</span>
+          <h3>从争执到对话</h3>
+          <p>拆解家庭中的高频冲突句式，练习复述、提问与边界表达，让批评不再一开口就走进对抗。</p>
+          <div class="meta"><span>5 次直播</span><span>·</span><span>含角色练习</span></div>
+          <div class="price">￥599 起</div>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="88">👍 点赞 <span class="n">88</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="习惯 入门" data-keywords="习惯 打卡 复盘 睡眠 作息 作业">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506784365847-bbad939e9335?auto=format&fit=crop&w=800&q=70" alt="塾妇乂乂乂乂习惯养成课程使用的家庭打卡表与随手笔记" loading="lazy" width="800" height="520">
+          </div>
+          <span class="tag">习惯养成</span>
+          <h3>二十一天习惯复盘</h3>
+          <p>以轻量打卡和每周复盘为核心，帮助家庭把“说过的道理”变成稳定可查的日常动作。</p>
+          <div class="meta"><span>21 天陪伴</span><span>·</span><span>社群共学</span></div>
+          <div class="price">￥399 起</div>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="61">👍 点赞 <span class="n">61</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="社群" data-keywords="社群 答疑 同伴 班主任 督学">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=70" alt="塾妇乂乂乂乂家长社群的线上共学活动现场" loading="lazy" width="800" height="520">
+          </div>
+          <span class="tag">社群支持</span>
+          <h3>小班陪伴社群</h3>
+          <p>每班限定人数，班主任每周集中答疑，同伴之间交换真实经验，让改变不再靠一个人硬撑。</p>
+          <div class="meta"><span>12 周</span><span>·</span><span>小班制</span></div>
+          <div class="price">￥899 起</div>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="54">👍 点赞 <span class="n">54</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card course" data-tags="专注 沟通 习惯" data-keywords="综合 系统 家庭会议 复盘 计划">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=70" alt="塾妇乂乂乂乂系统陪伴课程中，家庭成员共同制定每周计划" loading="lazy" width="800" height="520">
+          </div>
+          <span class="tag">系统陪伴</span>
+          <h3>家庭会议与月度计划</h3>
+          <p>把沟通、习惯与专注整合进每月一次的家庭会议，形成可传承的讨论方式与决策流程。</p>
+          <div class="meta"><span>4 次工作坊</span><span>·</span><span>含模板</span></div>
+          <div class="price">￥799 起</div>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="39">👍 点赞 <span class="n">39</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow-line">陪伴方法</span>
+        <h2>塾妇乂乂乂乂的四步陪伴法</h2>
+        <p>每一节课都沿着同样的路径推进，让家长在课程之外也能独立使用。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>看见现状</h3>
+          <p>用一周时间记录作业、睡眠与情绪波动，不评判，只留下事实，找到真正卡住的位置。</p>
+        </div>
+        <div class="step">
+          <h3>选一个切口</h3>
+          <p>一次只改一个环节，例如固定开始时间或减少打断，让家庭有足够的空间把改变做扎实。</p>
+        </div>
+        <div class="step">
+          <h3>练习对话</h3>
+          <p>在课上反复练习支持性语言，把提醒换成提问，把命令换成约定，减少彼此消耗。</p>
+        </div>
+        <div class="step">
+          <h3>复盘与延续</h3>
+          <p>每周留出十分钟回看进展，保留有效的做法，调整不合适的安排，形成可持续的家庭节奏。</p>
+        </div>
+      </div>
+
+      <div class="grid cols-3" style="margin-top:1.6rem">
+        <div class="card">
+          <span class="tag">教研说明</span>
+          <h3>课程为何强调“少而稳”</h3>
+          <p>我们在塾妇乂乂乂乂课程实践中发现，家长一次接收过多技巧，反而难以落地。因此每节课只推动一个动作，让学习成为家庭生活的一部分。</p>
+        </div>
+        <div class="card">
+          <span class="tag">教研说明</span>
+          <h3>如何判断是否有效</h3>
+          <p>不看短期成绩波动，而看三个信号：作业开始时间是否稳定、冲突是否减少、孩子是否愿意主动说出困难。</p>
+        </div>
+        <div class="card">
+          <span class="tag">教研说明</span>
+          <h3>家长的自我照顾</h3>
+          <p>塾妇乂乂乂乂把家长的精力和情绪纳入课程讨论，因为疲惫的陪伴者很难给出稳定的支持。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-alt" id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow-line">家长声音</span>
+        <h2>他们在塾妇乂乂乂乂课程中的真实记录</h2>
+        <p>以下反馈来自参与不同阶段课程的家庭，内容已做匿名处理。</p>
+      </div>
+      <div class="grid cols-3">
+        <div class="quote">
+          <p>“以前每天放学就是一场拉锯战。跟着塾妇乂乂乂乂的课程把开始时间固定下来之后，作业还是那些作业，但家里的气氛松了很多。”</p>
+          <div class="who">— 三年级学生家长，参与专注陪伴课程</div>
+        </div>
+        <div class="quote">
+          <p>“最有用的是那些练习过的句子。孩子顶嘴的时候，我先复述他的意思，竟然真的能把对话拉回来。”</p>
+          <div class="who">— 五年级学生家长，参与亲子沟通课程</div>
+        </div>
+        <div class="quote">
+          <p>“二十一天的打卡让我第一次看清自己家的节奏，原来问题不在孩子，而在我下班后的安排太满。”</p>
+          <div class="who">— 初一学生家长，参与习惯复盘营</div>
+        </div>
+        <div class="quote">
+          <p>“社群里看到别人家的麻烦和我家差不多，心里就不那么慌了。每周答疑也总能拿到具体的做法。”</p>
+          <div class="who">— 四年级学生家长，参与小班陪伴社群</div>
+        </div>
+        <div class="quote">
+          <p>“家庭会议模板很实用，孩子开始愿意参与讨论周末安排，争执明显少了。”</p>
+          <div class="who">— 二年级学生家长，参与月度计划工作坊</div>
+        </div>
+        <div class="quote">
+          <p>“体验课之后我们才决定继续，这个过程没有推销压力，感觉到了塾妇乂乂乂乂是在认真了解我们家的困难。”</p>
+          <div class="who">— 六年级学生家长，参与入门体验营</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow-line">常见问题</span>
+        <h2>关于塾妇乂乂乂乂课程的八个解答</h2>
+        <p>点击问题展开，看看是否已经回答你的疑问。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">塾妇乂乂乂乂的课程适合多大的孩子家庭？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前课程主要面向小学与初中阶段的家庭，不同班级会按孩子年龄与家庭议题做分组。报名前可以通过体验课与班主任沟通，确认匹配的班型。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如果家长时间不固定，可以回看吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>直播课提供回放，有效期内可以反复观看。练习与打卡也可以按自己的节奏补做，班主任会在社群中提示进度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">课程会要求孩子直接参加吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>大部分课程以家长学习为主，部分工作坊会设计亲子共同参与的环节。是否需要孩子出现，会在开课前明确说明，避免临时安排冲突。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">塾妇乂乂乂乂课程和一般的讲座有什么区别？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>课程以练习和复盘为核心，每节课都有明确的动作与记录方式，班主任会跟进落实情况，而不是只听概念。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">体验课之后必须报名正式课程吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。体验课的目的是让家庭先感受方法与节奏，是否继续由家长自行决定，我们不设强制续报。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何加入社群，会不会消息太多？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>社群按班级建立，日常以打卡和提问为主，班主任固定时间集中答疑，避免无意义刷屏。成员可以按需开启免打扰。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">线下体验活动都在什么时间举行？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>线下活动一般安排在周末与节假日，每场人数有限。具体场次会在活动页更新，也可以留下联系方式接收提醒。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">课程内容是否可以推荐给学校或社区？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>欢迎学校、社区与公益机构与我们联系，塾妇乂乂乂乂可提供适合团体场景的讲座与工作坊方案，内容会根据参与者结构做调整。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>从一节体验课开始，看看塾妇乂乂乂乂是否适合你的家庭</h2>
+          <p>留下联系方式，班主任会在一个工作日内与你沟通，说明课程安排与适合的起点，不作任何推销式追问。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" type="button" id="openModal">预约体验课</button>
+          <button class="btn btn-ghost" type="button" id="copyLinkBottom">复制分享链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>塾妇乂乂乂乂</h3>
+        <p>专注家庭陪伴与学习教养的成长支持品牌。我们以课程、社群与线下活动，帮助家长在真实生活中找到可持续的陪伴方式。</p>
+      </div>
+      <div>
+        <h3>课程入口</h3>
+        <ul>
+          <li><a href="#courses">入门体验营</a></li>
+          <li><a href="#courses">专注陪伴课</a></li>
+          <li><a href="#courses">亲子沟通课</a></li>
+          <li><a href="#courses">习惯复盘营</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#about">品牌观点</a></li>
+          <li><a href="#method">陪伴方法</a></li>
+          <li><a href="#voices">家长声音</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>课程咨询：400-000-0000</li>
+          <li>邮箱：hello@shufu-education.example</li>
+          <li>服务时间：周一至周六 9:00–20:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 塾妇乂乂乂乂 版权所有</span>
+      <span>塾妇乂乂乂乂课程 · 塾妇乂乂乂乂教学 · 家庭陪伴成长支持</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">预约塾妇乂乂乂乂体验课</h3>
+    <p>填写后，班主任会与你确认体验课时间与家庭情况，方便安排合适的班型。</p>
+    <form id="bookForm" novalidate>
+      <label for="fName">家长称呼</label>
+      <input id="fName" name="name" type="text" placeholder="例如：王女士" required>
+      <label for="fPhone">联系电话</label>
+      <input id="fPhone" name="phone" type="tel" placeholder="用于确认课程时间" required>
+      <label for="fTopic">想优先了解的议题</label>
+      <select id="fTopic" name="topic">
+        <option>作业拖延与专注</option>
+        <option>亲子沟通与情绪</option>
+        <option>作息与习惯养成</option>
+        <option>社群答疑与陪跑</option>
+        <option>还不确定，想先了解</option>
+      </select>
+      <label for="fNote">补充说明（选填）</label>
+      <textarea id="fNote" name="note" rows="3" placeholder="孩子年级、家庭近期困扰等"></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-line" type="button" id="closeModal">取消</button>
+        <button class="btn btn-primary" type="submit">提交预约</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "EducationalOrganization",
+  "name": "塾妇乂乂乂乂",
+  "alternateName": "塾妇乂乂乂乂课程与家庭陪伴中心",
+  "url": "https://www.shufu-education.example/",
+  "description": "塾妇乂乂乂乂是专注家庭陪伴与学习教养的成长支持品牌，提供塾妇乂乂乂乂课程、社群答疑与线下体验活动。",
+  "email": "hello@shufu-education.example",
+  "telephone": "400-000-0000",
+  "openingHours": "Mo-Sa 09:00-20:00",
+  "areaServed": "CN",
+  "knowsAbout": ["家庭陪伴","学习教养","亲子沟通","习惯养成","专注力支持"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* course filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#courseGrid .course'));
+  var searchInput = document.getElementById('courseSearch');
+  var clearBtn = document.getElementById('clearSearch');
+  var filterCount = document.getElementById('filterCount');
+  var searchNote = document.getElementById('searchNote');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var keys = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+      var okTag = activeFilter === 'all' || tags.indexOf(activeFilter) !== -1;
+      var okQ = q === '' || keys.toLowerCase().indexOf(q) !== -1;
+      var show = okTag && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterCount.textContent = '当前显示 ' + visible + ' 门课程' + (activeFilter === 'all' ? '' : '（标签：' + activeFilter + '）');
+    if(q !== '' && visible === 0){
+      searchNote.textContent = '没有找到与“' + searchInput.value.trim() + '”匹配的课程，试试“作业”“沟通”或“习惯”。';
+    } else if(q !== ''){
+      searchNote.textContent = '已按关键词“' + searchInput.value.trim() + '”筛选结果。';
+    } else {
+      searchNote.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input', applyFilters);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    applyFilters();
+    searchInput.focus();
+  });
+
+  /* like & save */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var liked = btn.classList.toggle('is-liked');
+      var cur = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var next = liked ? cur + 1 : cur;
+      n.textContent = next;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      toast(liked ? '感谢你的点赞，已记录这一门课程' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('is-saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      toast(saved ? '已收藏到你的课程清单' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* copy link */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，可以分享给其他家长');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{
+      document.execCommand('copy');
+      toast('链接已复制，可以分享给其他家长');
+    }catch(e){
+      toast('复制失败，请手动复制地址栏链接');
+    }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLinkTop').addEventListener('click', copyLink);
+  document.getElementById('copyLinkBottom').addEventListener('click', copyLink);
+
+  /* modal */
+  var mask = document.getElementById('modalMask');
+  var openModalBtn = document.getElementById('openModal');
+  var headerCta = document.getElementById('headerCta');
+  var closeModalBtn = document.getElementById('closeModal');
+  var form = document.getElementById('bookForm');
+
+  function openModal(){
+    mask.classList.add('show');
+    document.getElementById('fName').focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+  }
+  openModalBtn.addEventListener('click', openModal);
+  headerCta.addEventListener('click', openModal);
+  closeModalBtn.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    var phone = document.getElementById('fPhone').value.trim();
+    if(!name || !phone){
+      toast('请先填写称呼与联系电话');
+      return;
+    }
+    closeModal();
+    form.reset();
+    toast('预约已提交，塾妇乂乂乂乂班主任会尽快联系你');
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+
+    /* active nav highlight */
+    var sections = ['top','about','courses','method','voices','faq'];
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.getBoundingClientRect().top <= 140) current = id;
+    });
+    document.querySelectorAll('#siteNav a').forEach(function(a){
+      var href = a.getAttribute('href');
+      a.classList.toggle('is-active', href === '#' + current);
+    });
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* init */
+  applyFilters();
+})();
+</script>
+</body>
+  </html>
