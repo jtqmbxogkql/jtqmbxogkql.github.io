@@ -1,0 +1,850 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美丰影视官网_美丰影视制作公司_影视广告拍摄宣传片</title>
+<meta name="description" content="美丰影视官网是美丰影视制作公司的官方站点，专注宣传片拍摄、影视广告制作、企业形象片与短视频内容，提供从创意策划到拍摄剪辑的一站式影视服务。">
+<meta name="keywords" content="美丰影视,美丰影视官网,美丰影视制作公司,宣传片拍摄,影视广告制作,企业形象片">
+<meta name="author" content="美丰影视">
+<meta name="theme-color" content="#12324f">
+<link rel="canonical" href="https://www.meifengfilm.example/">
+<meta property="og:title" content="美丰影视官网_美丰影视制作公司_影视广告拍摄宣传片">
+<meta property="og:description" content="美丰影视官网，专注宣传片拍摄、影视广告制作与企业形象片的一站式影视制作公司。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "美丰影视",
+  "alternateName": "美丰影视官网",
+  "url": "https://www.meifengfilm.example/",
+  "description": "美丰影视是专注宣传片拍摄、影视广告制作与企业形象片的影视制作公司。",
+  "foundingDate": "2012",
+  "areaServed": "中国",
+  "sameAs": ["https://www.meifengfilm.example/about"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-000-0000",
+    "contactType": "客户合作",
+    "availableLanguage": ["zh-CN"]
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#12324f;
+  --brand-2:#1f5c86;
+  --accent:#e2763a;
+  --accent-soft:#f6dccb;
+  --ink:#1a222b;
+  --ink-2:#48566a;
+  --line:#dde4ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,50,79,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(0.95rem,0.9rem + 0.2vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,1.2rem + 1vw,2rem);color:var(--brand)}
+h3{font-size:clamp(1.05rem,1rem + 0.4vw,1.25rem);color:var(--brand)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.02em;color:var(--brand);display:flex;align-items:center;gap:.55rem}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.9rem;font-weight:700;
+  box-shadow:0 4px 14px rgba(31,92,134,.35);
+}
+.nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  display:block;padding:.5rem .85rem;border-radius:999px;color:var(--ink-2);
+  font-weight:600;font-size:.94rem;transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#eaf1f7;color:var(--brand);outline:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:44px;cursor:pointer;padding:0;place-items:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);margin:3px auto;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0e2a41 0%,#12324f 42%,#1f5c86 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 22%,rgba(226,118,58,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center;padding:clamp(2.5rem,6vw,5rem) 0}
+.hero h1{font-size:clamp(1.7rem,1.3rem + 2.2vw,2.9rem);margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero p{color:#d7e5f0;max-width:46ch}
+.hero-tag{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.05em;margin-bottom:1rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(226,118,58,.35)}
+.btn-primary:hover{background:#cf6227;color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:#fff;color:var(--brand);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #ffd8bd;outline-offset:2px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.8rem}
+.hero-stats b{display:block;font-size:1.4rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.78rem;color:#b9cfe0}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.28);
+}
+.hero-card img{aspect-ratio:4/3;object-fit:cover}
+
+/* sections */
+section{padding:clamp(2.5rem,5vw,4.5rem) 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head .kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase}
+.sec-head p{color:var(--ink-2)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 36px rgba(18,50,79,.14);border-color:#bdd0e0}
+.card .num{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.08em}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* project filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.5rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;transition:.18s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search{position:relative;min-width:220px;flex:1 1 220px;max-width:340px}
+.search input{
+  width:100%;padding:.6rem .9rem .6rem 2.2rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:transparent}
+.search::before{content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-52%);color:var(--ink-2);font-size:1.05rem}
+
+.projects{display:grid;gap:1.2rem;grid-template-columns:repeat(3,1fr)}
+.project{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s,box-shadow .2s;
+}
+.project:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(18,50,79,.15)}
+.project img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.project:hover img{transform:scale(1.05)}
+.project-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.project-body .chip{
+  align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--brand-2);
+  background:#e8f1f8;border-radius:999px;padding:.14rem .7rem;margin-bottom:.5rem;
+}
+.project-body h3{margin-bottom:.35rem;font-size:1.05rem}
+.project-body p{color:var(--ink-2);font-size:.9rem;margin-bottom:.9rem}
+.project-meta{display:flex;align-items:center;gap:.6rem;margin-top:auto;flex-wrap:wrap}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.85rem;font-weight:700;
+  color:var(--ink-2);cursor:pointer;transition:.18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#a34a17}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .7rem;
+  font-size:.85rem;cursor:pointer;color:var(--ink-2);transition:.18s;
+}
+.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.fav-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* process */
+.process{display:grid;gap:1rem;grid-template-columns:repeat(4,1fr);counter-reset:step}
+.step{background:#fff;border-radius:var(--radius);border:1px solid var(--line);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-14px;left:1.1rem;background:var(--brand);color:#fff;
+  font-size:.78rem;font-weight:800;padding:.2rem .6rem;border-radius:8px;letter-spacing:.06em;
+}
+.step h3{margin-top:.6rem;font-size:1rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* stats band */
+.band{background:linear-gradient(100deg,var(--brand),var(--brand-2));color:#fff}
+.band-inner{display:grid;gap:1.5rem;grid-template-columns:repeat(4,1fr);padding:clamp(2rem,4vw,3rem) 0}
+.band-inner div{text-align:center}
+.band-inner b{display:block;font-size:clamp(1.6rem,1.2rem + 1.4vw,2.3rem);line-height:1.1}
+.band-inner span{color:#c9dbea;font-size:.86rem}
+
+/* news list */
+.news{display:grid;gap:1.1rem;grid-template-columns:repeat(3,1fr)}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);transition:transform .2s,border-color .2s}
+.news-item:hover{transform:translateY(-4px);border-color:#bdd0e0}
+.news-item time{display:block;font-size:.8rem;color:var(--accent);font-weight:700;margin-bottom:.5rem}
+.news-item h3{font-size:1.02rem;margin-bottom:.4rem}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin-bottom:.8rem}
+.more-btn{background:none;border:none;color:var(--brand-2);font-weight:700;font-size:.88rem;cursor:pointer;padding:0;text-decoration:underline}
+.more-btn:hover{color:var(--accent)}
+.news-extra{display:none;margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.88rem;color:var(--ink-2)}
+.news-extra.open{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* faq */
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.7rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:var(--brand-2);box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:700;color:var(--brand);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.2rem;color:var(--accent);line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin:.8rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* cta */
+.cta{
+  background:#0f2a41;color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;gap:1.2rem;grid-template-columns:1.4fr .9fr;align-items:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#c6d8e6;margin:0}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end}
+
+/* footer */
+footer.site{background:#0c2135;color:#a9c0d3;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1.2fr}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+footer.site ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+footer.site a{color:#a9c0d3}
+footer.site a:hover{color:#fff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;transform:translateY(10px);pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;transform:none;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero-card{max-width:520px}
+  .g4,.process,.band-inner{grid-template-columns:repeat(2,1fr)}
+  .projects,.news,.g3{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:grid}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1rem 1rem;gap:.2rem;
+    box-shadow:0 14px 30px rgba(18,50,79,.12);display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{border-radius:10px;padding:.7rem .9rem}
+  .projects,.news,.g3,.g2,.g4,.process,.band-inner{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .hero-stats b{font-size:1.1rem}
+  .foot-grid{grid-template-columns:1fr}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .search{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="美丰影视官网首页">
+      <span class="logo-mark" aria-hidden="true">MF</span>
+      美丰影视
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="active">关于美丰</a></li>
+        <li><a href="#services">影视服务</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#insights">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-tag">美丰影视官网 · 一站式影视制作</span>
+        <h1 id="heroTitle">用镜头为品牌立传，<em>美丰影视</em>让好故事被看见</h1>
+        <p>美丰影视是一家专注企业宣传片拍摄、影视广告制作与品牌短视频内容的生产型影视公司。从脚本创意、分镜设计，到棚拍与外景执行、后期调色与声音设计，我们把每一个环节握在自己手里，让传播效率与影片质感同时在线。</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">预约影片方案沟通</a>
+          <a href="#works" class="btn btn-ghost">查看美丰影视代表作</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>13 年</b><span>影视制作沉淀</span></div>
+          <div><b>860+</b><span>交付影片项目</span></div>
+          <div><b>42 天</b><span>平均全案周期</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70"
+             alt="美丰影视摄制组在摄影棚内布置灯光拍摄企业宣传片" width="900" height="675" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">About Meifeng</p>
+        <h2 id="aboutTitle">关于美丰影视：一家把工业细节拍清楚的影视公司</h2>
+        <p>美丰影视成立于2013年，团队由导演、摄影师、制片、美术与后期调色师组成。我们更擅长把复杂的工艺流程、生产标准和企业价值观，翻译成观众愿意看完并记住的影像表达。这些年，美丰影视为制造业、医疗器械、新能源、消费品牌与地方文旅客户提供服务，在影视广告制作与企业形象片领域积累了稳定的方法论。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <p class="num">01 / 懂行业</p>
+          <h3>先理解业务，再按下录制键</h3>
+          <p>美丰影视的策划团队会先进入客户现场，跟随产线、研发与一线人员工作一天，把真实语境中的关键动作提炼成可拍摄的镜头语言，避免"漂亮却空洞"的宣传片。</p>
+        </article>
+        <article class="card">
+          <p class="num">02 / 重执行</p>
+          <h3>自有设备与稳定班组</h3>
+          <p>公司常备电影级摄影机、轨道、灯光与航拍机组，主力摄制班组成员长期合作，大型外景和跨城拍摄也能按计划推进，减少临时协调带来的不确定性。</p>
+        </article>
+        <article class="card">
+          <p class="num">03 / 保交付</p>
+          <h3>标准化后期管线</h3>
+          <p>从素材归档、粗剪确认到调色与混音，美丰影视采用分阶段确认机制，每一个版本都附带修改说明，让客户在清晰的节点上做决策。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="alt" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Services</p>
+        <h2 id="servicesTitle">美丰影视的核心服务</h2>
+        <p>围绕品牌传播的不同场景，美丰影视提供可单独采购、也可打包执行的影视服务模块。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <h3>企业宣传片拍摄</h3>
+          <p>面向招商、展会与官网首页的品牌主片，通常为3至6分钟，强调企业实力与价值观的完整叙事。</p>
+        </article>
+        <article class="card">
+          <h3>影视广告制作</h3>
+          <p>15秒与30秒电视及信息流广告，从创意提案到TVC成片，兼顾投放平台的画幅与审核规范。</p>
+        </article>
+        <article class="card">
+          <h3>产品与工厂纪实</h3>
+          <p>微距与高速镜头结合，呈现工艺精度与质量标准，适合精密制造、食品与医疗器械行业。</p>
+        </article>
+        <article class="card">
+          <h3>短视频内容矩阵</h3>
+          <p>按季度批量生产适合社交平台的竖版内容，支持系列化拍摄与长期内容排期。</p>
+        </article>
+        <article class="card">
+          <h3>企业形象片</h3>
+          <p>以人物访谈为主线，讲述创始人、工程师与技术工人的真实故事，塑造有温度的品牌人格。</p>
+        </article>
+        <article class="card">
+          <h3>航拍与大型外景</h3>
+          <p>厂区、园区、风电与基建项目的空中影像，配合地面机位形成规模感与空间叙事。</p>
+        </article>
+        <article class="card">
+          <h3>三维动画与合成</h3>
+          <p>配合实拍融入三维原理演示、数据可视化与结构剖面，解释不易拍摄的内部机制。</p>
+        </article>
+        <article class="card">
+          <h3>后期与素材资产交付</h3>
+          <p>调色、混音、字幕与多版本裁切，同时整理可复用的素材库，方便客户后续二次传播。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Selected Works</p>
+        <h2 id="worksTitle">美丰影视作品案例精选</h2>
+        <p>按项目类型筛选，或直接搜索你关心的行业关键词。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="tags" role="group" aria-label="作品类型筛选">
+          <button class="tag" data-filter="all" aria-pressed="true">全部</button>
+          <button class="tag" data-filter="宣传片" aria-pressed="false">企业宣传片</button>
+          <button class="tag" data-filter="广告" aria-pressed="false">影视广告</button>
+          <button class="tag" data-filter="人物" aria-pressed="false">人物纪实</button>
+          <button class="tag" data-filter="产品" aria-pressed="false">产品影片</button>
+        </div>
+        <div class="search">
+          <label class="sr" for="workSearch">搜索美丰影视作品</label>
+          <input type="search" id="workSearch" placeholder="搜索行业或片名，如：新能源">
+        </div>
+      </div>
+
+      <div class="projects" id="projectList">
+        <article class="project" data-cat="宣传片" data-key="新能源 储能 电池 企业形象">
+          <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=800&q=70" alt="美丰影视为新能源企业拍摄的宣传片中光伏阵列航拍画面" width="800" height="500" loading="lazy">
+          <div class="project-body">
+            <span class="chip">企业宣传片</span>
+            <h3>《向光而行》新能源品牌主片</h3>
+            <p>三天横跨两座厂区，用航拍与产线微距结合，讲述储能电池从材料到装车交付的全过程。</p>
+            <div class="project-meta">
+              <button class="like-btn" data-likes="128" aria-pressed="false">点赞 <b>128</b></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-cat="产品" data-key="医疗器械 精密 手术 产品影片">
+          <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=70" alt="美丰影视产品影片拍摄现场展示精密医疗器械的微距镜头" width="800" height="500" loading="lazy">
+          <div class="project-body">
+            <span class="chip">产品影片</span>
+            <h3>《毫厘之间》精密器械产品片</h3>
+            <p>以高速摄影放大装配误差的对比画面，将企业的质检标准转化为可视化的说服力。</p>
+            <div class="project-meta">
+              <button class="like-btn" data-likes="96" aria-pressed="false">点赞 <b>96</b></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-cat="广告" data-key="城市 文旅 广告 夜景">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="美丰影视拍摄的城市文旅广告片夜景灯光与山体轮廓" width="800" height="500" loading="lazy">
+          <div class="project-body">
+            <span class="chip">影视广告</span>
+            <h3>《夜未眠》城市文旅广告</h3>
+            <p>30秒竖版与16:9双版本同时交付，覆盖地铁屏与短视频平台的投放需求。</p>
+            <div class="project-meta">
+              <button class="like-btn" data-likes="154" aria-pressed="false">点赞 <b>154</b></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-cat="人物" data-key="工程师 人物 纪实 访谈">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="美丰影视人物纪实影片中团队围坐讨论工作方案的访谈场景" width="800" height="500" loading="lazy">
+          <div class="project-body">
+            <span class="chip">人物纪实</span>
+            <h3>《十年如一日》工程师群像</h3>
+            <p>六位一线工程师的平行访谈，配合十年老旧影像资料，构成企业的时间厚度。</p>
+            <div class="project-meta">
+              <button class="like-btn" data-likes="87" aria-pressed="false">点赞 <b>87</b></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-cat="宣传片" data-key="食品 工厂 生产 宣传片">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="美丰影视拍摄食品工厂宣传片中的生产线与洁净车间画面" width="800" height="500" loading="lazy">
+          <div class="project-body">
+            <span class="chip">企业宣传片</span>
+            <h3>《鲜于源头》食品工厂纪实</h3>
+            <p>从田间到餐桌的连续镜头，用自然光与现场收音保留真实的生产气息。</p>
+            <div class="project-meta">
+              <button class="like-btn" data-likes="73" aria-pressed="false">点赞 <b>73</b></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-cat="广告" data-key="消费品牌 广告 快消">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="美丰影视消费品牌广告拍摄中的模特与产品陈列画面" width="800" height="500" loading="lazy">
+          <div class="project-body">
+            <span class="chip">影视广告</span>
+            <h3>《一键成交》消费品牌TVC</h3>
+            <p>棚拍与自然光外景交替，用节庆氛围串起产品在家庭场景中的使用价值。</p>
+            <div class="project-meta">
+              <button class="like-btn" data-likes="112" aria-pressed="false">点赞 <b>112</b></button>
+              <button class="fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <p class="empty" id="emptyTip" hidden>没有找到匹配的美丰影视作品，试试换个关键词或清除筛选。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" aria-label="美丰影视能力数据">
+    <div class="wrap band-inner">
+      <div><b>860+</b><span>累计交付影片</span></div>
+      <div><b>320</b><span>合作品牌客户</span></div>
+      <div><b>96%</b><span>客户复购与推荐</span></div>
+      <div><b>28</b><span>常驻摄制组成员</span></div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Workflow</p>
+        <h2 id="processTitle">美丰影视的四个制作阶段</h2>
+        <p>每个阶段都有明确的产出物与确认节点，让品牌方随时掌握进度与预算使用情况。</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <h3>需求沟通</h3>
+          <p>梳理传播目标、投放渠道与关键受众，确定影片时长、风格参考与必要的实拍场地。</p>
+        </div>
+        <div class="step">
+          <h3>创意策划</h3>
+          <p>输出创意提案、文字脚本与分镜初稿，明确每个镜头的信息点与情绪节奏。</p>
+        </div>
+        <div class="step">
+          <h3>现场拍摄</h3>
+          <p>制定日程与勘景方案，配备摄影、灯光、录音与场务，保障工厂与户外环境的合规拍摄。</p>
+        </div>
+        <div class="step">
+          <h3>后期成片</h3>
+          <p>粗剪确认、精剪调色、动效与混音，按投放平台交付多版本母版与压缩素材。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insights" class="alt" aria-labelledby="insightsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Insights</p>
+        <h2 id="insightsTitle">影视行业观察与美丰影视动态</h2>
+        <p>关于宣传片拍摄、影视广告制作与企业内容运营的经验记录。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>企业宣传片为什么越来越短</h3>
+          <p>展会与官网首屏的观看窗口正在压缩，3分钟主片加30秒精华版的双版本交付，成为多数品牌的新选择。</p>
+          <button class="more-btn" data-more="news1">展开全文</button>
+          <div class="news-extra" id="news1">
+            美丰影视在近两年的项目复盘中注意到，客户对宣传片的长度容忍度明显下降，但对信息密度的要求反而提高。因此我们会把"一句话说清核心优势"放在开篇前15秒，再用具体场景与人物支撑论点。对于需要完整呈现工艺的企业，我们建议主片保留完整叙事，同时单独剪出适合竖版投放的短版本，同一批素材形成三到四个传播物料，摊薄单位成本。
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-26">2026-10-26</time>
+          <h3>工厂拍摄的三大准备事项</h3>
+          <p>电力增容、安全通道与生产班组协调，往往决定了一场产线拍摄能否按计划完成。</p>
+          <button class="more-btn" data-more="news2">展开全文</button>
+          <div class="news-extra" id="news2">
+            在进入客户厂区之前，美丰影视会先完成一次实地勘景，确认灯光功率、拍摄时段的自然光方向以及需要提前清场的区域。同时与安全负责人确认动火、登高与航拍的空域申请，避免拍摄日现场返工。生产班组的配合同样关键：我们通常会安排一到两名技术骨干出任"现场顾问"，帮助镜头还原真实操作顺序。
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-09-30">2026-09-30</time>
+          <h3>广告片的画幅与审核前置</h3>
+          <p>在创意阶段就把投放平台的画幅、时长与字幕规范纳入考虑，能显著减少后期返工。</p>
+          <button class="more-btn" data-more="news3">展开全文</button>
+          <div class="news-extra" id="news3">
+            同一支广告往往需要在电视、地铁屏与信息流平台同时上线，安全区与字幕位置并不一致。美丰影视的做法是在分镜阶段就标注关键信息的构图留白，拍摄时按最大安全区取景，后期再按不同平台裁切输出。涉及数据对比与功效表述的文案，我们也会在脚本确认环节提示客户提前完成内部审核，让创意与合规同步推进。
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">FAQ</p>
+        <h2 id="faqTitle">美丰影视常见问题</h2>
+        <p>关于预算、周期与合作的常见疑问，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>一条企业宣传片的制作周期大约多久？</summary>
+          <p>标准3至5分钟企业宣传片，从脚本确认到成片交付通常为35至45个工作日。如果涉及跨城外景、航拍空域申请或三维动画，周期会相应延长，美丰影视会在合同阶段给出带节点的排期表。</p>
+        </details>
+        <details>
+          <summary>预算主要由哪些部分构成？</summary>
+          <p>大致分为创意策划、前期筹备、拍摄执行、后期制作与音乐版权五块。拍摄天数、机位数量、演员与场地租赁对总价影响最大。我们会在方案中列出分项预算，方便客户按需调整。</p>
+        </details>
+        <details>
+          <summary>可以只采购后期或只做单次拍摄吗？</summary>
+          <p>可以。美丰影视支持单项服务采购，例如仅承接剪辑调色，或只安排一天航拍机组完成外景素材采集，客户也可将素材交由内部团队继续使用。</p>
+        </details>
+        <details>
+          <summary>厂区拍摄涉及保密与安全问题怎么办？</summary>
+          <p>我们会签署保密协议，拍摄班组统一佩戴标识，并对涉密区域做机身贴膜与素材加密归档。安全方面提前确认通道、照明与防护要求，必要时安排专人现场值守。</p>
+        </details>
+        <details>
+          <summary>成片交付包含哪些文件？</summary>
+          <p>通常包含剪辑母版、多平台压缩版本、无字幕版、静帧截图以及整理归档的精选素材。如需原始文件，可在项目立项时约定交付范围。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="contactTitle">把你的品牌故事交给美丰影视</h2>
+          <p>告诉我们你的行业、传播目标与期望上线时间，美丰影视将在两个工作日内回传初步创意方向与预算区间。欢迎带稿沟通，也欢迎只带着一个模糊的想法来。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="copyLink">复制官网链接</button>
+          <a class="btn btn-ghost" href="#works">先看作品</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>美丰影视</h3>
+        <p>专注宣传片拍摄、影视广告制作与企业形象片的一站式影视制作公司，用一帧一帧的耐心，把品牌价值讲清楚。</p>
+        <p><a href="#top">返回美丰影视首页</a></p>
+      </div>
+      <div>
+        <h3>服务导航</h3>
+        <ul>
+          <li><a href="#services">企业宣传片拍摄</a></li>
+          <li><a href="#services">影视广告制作</a></li>
+          <li><a href="#services">产品与工厂纪实</a></li>
+          <li><a href="#services">短视频内容矩阵</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#about">关于美丰影视</a></li>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>商务合作</h3>
+        <ul>
+          <li>合作邮箱：hello@meifengfilm.example</li>
+          <li>项目热线：400-000-0000</li>
+          <li>工作时间：周一至周五 09:30–18:30</li>
+          <li>地址：美丰影视创意园拍摄基地</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 美丰影视官网 · 保留所有权利</span>
+      <span>影视广告 · 宣传片拍摄 · 企业形象片</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', String(!open));
+    navLinks.classList.toggle('open', !open);
+    burger.setAttribute('aria-label', open ? '展开导航菜单' : '收起导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var sections = ['about','services','works','process','insights','faq','contact'];
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+
+  /* 作品筛选 + 搜索 */
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var projects = Array.prototype.slice.call(document.querySelectorAll('.project'));
+  var searchInput = document.getElementById('workSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    projects.forEach(function(p){
+      var cat = p.getAttribute('data-cat');
+      var key = (p.getAttribute('data-key') + ' ' + p.textContent).toLowerCase();
+      var okCat = (currentFilter === 'all') || cat === currentFilter;
+      var okKw = !kw || key.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      p.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(o){o.setAttribute('aria-pressed','false');});
+      t.setAttribute('aria-pressed','true');
+      currentFilter = t.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-likes'),10);
+      var b = btn.querySelector('b');
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        b.textContent = base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        b.textContent = base + 1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!pressed));
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已收藏该作品');
+    });
+  });
+
+  /* 新闻展开 */
+  document.querySelectorAll('.more-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var el = document.getElementById(btn.getAttribute('data-more'));
+      var open = el.classList.toggle('open');
+      btn.textContent = open ? '收起全文' : '展开全文';
+    });
+  });
+
+  /* 复制链接 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('美丰影视官网链接已复制');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
